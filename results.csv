@@ -1,0 +1,12 @@
+Image,Actual,ashish-001 prediction,ashish-001 confidence,ashish-001 result,NYUAD prediction,NYUAD confidence,NYUAD result
+fake_image1.jpeg,Fake,Fake,99.0%,Correct,Real,98.8%,Wrong
+fake_image2.jpeg,Fake,Fake,96.8%,Correct,Real,91.5%,Wrong
+fake_image3.jpeg,Fake,Fake,96.6%,Correct,Fake,99.8%,Correct
+fake_image4.jpeg,Fake,Fake,99.9%,Correct,Fake,98.6%,Correct
+fake_image5.jpeg,Fake,Fake,99.9%,Correct,Real,93.0%,Wrong
+fake_modern.png,Fake,Fake,99.7%,Correct,Fake,62.6%,Correct
+real_image1.jpeg,Real,Fake,100.0%,Wrong,Real,99.6%,Correct
+real_image2.jpeg,Real,Real,99.8%,Correct,Real,98.6%,Correct
+real_image3.jpeg,Real,Fake,99.9%,Wrong,Fake,99.9%,Wrong
+real_image4.jpeg,Real,Real,99.9%,Correct,Fake,96.6%,Wrong
+real_image5.jpeg,Real,Fake,93.4%,Wrong,Real,99.3%,Correct
